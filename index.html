@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sidharth's personal portfolio website - Aspiring DevOps and Cloud Engineer. Discover projects, certifications, technical skills, and experience in cloud computing, containerization, and automation.">
+  <meta name="author" content="Sidharth">
+  <meta name="keywords" content="DevOps, Cloud Engineer, Sidharth Portfolio, AWS, Kubernetes, Docker, Terraform, Jenkins, Linux Automation, B.Tech IT, Ernakulam, Kochi, Kerala">
+  <title>Sidharth | Aspiring DevOps & Cloud Engineer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons CDN -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="preloader-logo"><span>Sidharth</span></div>
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">COMPILING ENVIRONMENT...</div>
+  </div>
+
+  <!-- ==========================================================================
+       Navigation Bar
+       ========================================================================== */ -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="#home">
+        <i class="fa-solid fa-terminal me-2 text-cyan" style="color: var(--accent-cyan);"></i><span>Sidharth</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse navbar-collapse-custom justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#experience">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#certifications">Certifications</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#education">Education</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#resume">Resume</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link-custom" href="#contact">Contact</a>
+          </li>
+          
+          <!-- Light/Dark Mode Switch -->
+          <li class="nav-item theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+              <input type="checkbox" id="checkbox">
+              <div class="slider">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+              </div>
+            </label>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       Hero Section
+       ========================================================================== */ -->
+  <section id="home" class="hero-section">
+    <div class="hero-background-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+    </div>
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text details -->
+        <div class="col-lg-6 mb-5 mb-lg-0 text-lg-start text-center">
+          <div class="hero-subtitle mb-2 reveal reveal-left active">SYSTEMS AUTOMATION & CLOUD</div>
+          <h1 class="hero-title reveal reveal-left active">Hello, I'm <span>Sidharth</span></h1>
+          <div class="typing-container reveal reveal-left active">
+            I'm an <span class="typed-text"></span>
+          </div>
+          <p class="hero-description reveal reveal-left active">
+            Passionate about DevOps and Cloud Computing, I am dedicated to building scalable, secure, and automated infrastructure. I enjoy working with cloud platforms, containerization, CI/CD pipelines, and Infrastructure as Code to deliver reliable applications while continuously learning and adopting industry best practices.
+          </p>
+          <div class="d-flex flex-wrap gap-3 justify-content-lg-start justify-content-center reveal reveal-up active">
+            <a href="resume.pdf" target="_blank" class="btn glow-btn"><i class="fa-solid fa-file-arrow-down me-2"></i>Download Resume</a>
+            <a href="#projects" class="btn outline-btn">View Projects</a>
+            <a href="#contact" class="btn outline-btn">Contact Me</a>
+          </div>
+          <div class="hero-socials reveal reveal-up active">
+            <a href="https://github.com/sidharth-420" target="_blank" class="hero-social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/sidharth-shai" target="_blank" class="hero-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:sidharthshai98@gmail.com" class="hero-social-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        
+        <!-- Live DevOps Pipeline Visualizer Graphic (Right side) -->
+        <div class="col-lg-6 text-center">
+          <div class="devops-canvas-container reveal reveal-right active">
+            <div class="pipeline-visualizer">
+              <div class="pipeline-header">
+                <div class="pipeline-dots">
+                  <span class="dot-red"></span>
+                  <span class="dot-yellow"></span>
+                  <span class="dot-green"></span>
+                </div>
+                <span>automation-pipeline-run.yaml</span>
+                <span class="mono-text text-success"><i class="fa-solid fa-circle-play me-1"></i>Running</span>
+              </div>
+              
+              <div class="pipeline-nodes">
+                <div class="pipeline-line"></div>
+                <div class="pipeline-progress-line"></div>
+                
+                <div class="pipeline-node" data-status="success">
+                  <i class="fa-solid fa-code-commit"></i>
+                  <span class="node-label">Commit</span>
+                </div>
+                <div class="pipeline-node" data-status="success">
+                  <i class="fa-solid fa-box-open"></i>
+                  <span class="node-label">Build</span>
+                </div>
+                <div class="pipeline-node" data-status="active">
+                  <i class="fa-solid fa-flask"></i>
+                  <span class="node-label">Test</span>
+                </div>
+                <div class="pipeline-node">
+                  <i class="fa-solid fa-cloud-arrow-up"></i>
+                  <span class="node-label">Deploy</span>
+                </div>
+              </div>
+              
+              <div class="pipeline-terminal">
+                <div id="terminal-body"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       About Me
+       ========================================================================== */ -->
+  <section id="about" class="about-section bg-secondary-wrap">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">About Me</h2>
+      <div class="row align-items-center mb-5">
+        <!-- Profile Image Wrapper -->
+        <div class="col-lg-5 mb-5 mb-lg-0 text-center">
+          <div class="reveal reveal-left">
+            <div class="about-img-container">
+              <img src="images/photo.JPG" alt="Sidharth" class="about-img">
+            </div>
+          </div>
+        </div>
+        
+        <!-- Text Info -->
+        <div class="col-lg-7 text-lg-start text-center">
+          <div class="reveal reveal-right">
+            <h3 class="mb-3">I am Sidharth</h3>
+            <h4 class="text-cyan mb-4" style="color: var(--accent-cyan);">Aspiring DevOps Engineer | Cloud Enthusiast</h4>
+            <p class="text-secondary mb-4">
+              I am an IT graduate focused on building a career in DevOps and Cloud Engineering. Currently sharpening my skills in Linux, AWS, Docker, Git, CI/CD, and automation while working on practical projects and real-world scenarios.
+            </p>
+            <p class="text-secondary mb-4">
+              I believe in continuous learning, automation-first thinking, and building reliable infrastructure that enables teams to move faster and smarter. My goal is to help organizations deliver scalable and efficient solutions through modern DevOps practices.
+            </p>
+            <p class="text-secondary mb-4">
+              Always open to learning, collaboration, and new opportunities in Cloud and DevOps.
+            </p>
+            <div class="row g-4 text-center mt-2">
+              <div class="col-sm-6 col-md-3">
+                <div class="glass-card stat-card">
+                  <div class="stat-icon"><i class="fa-solid fa-layer-group"></i></div>
+                  <div class="stat-number" data-target="4">0</div>
+                  <div class="stat-title">Projects</div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-3">
+                <div class="glass-card stat-card">
+                  <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                  <div class="stat-number" data-target="20">0</div>
+                  <div class="stat-title">Technologies</div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-3">
+                <div class="glass-card stat-card">
+                  <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                  <div class="stat-number" data-target="5">0</div>
+                  <div class="stat-title">Certifications</div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-3">
+                <div class="glass-card stat-card">
+                  <div class="stat-icon"><i class="fa-brands fa-git-branch"></i></div>
+                  <div class="stat-number" data-target="15">0</div>
+                  <div class="stat-title">GitHub Repos</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Skills Section
+       ========================================================================== */ -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">Technical Skills</h2>
+      
+      <!-- Core Circular Skills (Linux, AWS, Docker, Git) -->
+      <div class="row justify-content-center g-4 mb-5 reveal reveal-up">
+        <div class="col-6 col-md-3 col-lg-2">
+          <div class="skill-circle-item">
+            <div class="skill-circle">
+              <svg>
+                <circle cx="50" cy="50" r="45" class="circle-bg"></circle>
+                <circle cx="50" cy="50" r="45" class="circle-progress" data-progress="85"></circle>
+              </svg>
+              <div class="skill-circle-text">85%</div>
+            </div>
+            <h5 class="skill-circle-title">Linux</h5>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <div class="skill-circle-item">
+            <div class="skill-circle">
+              <svg>
+                <circle cx="50" cy="50" r="45" class="circle-bg"></circle>
+                <circle cx="50" cy="50" r="45" class="circle-progress" data-progress="78"></circle>
+              </svg>
+              <div class="skill-circle-text" style="color: var(--accent-blue);">78%</div>
+            </div>
+            <h5 class="skill-circle-title">AWS</h5>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <div class="skill-circle-item">
+            <div class="skill-circle">
+              <svg>
+                <circle cx="50" cy="50" r="45" class="circle-bg"></circle>
+                <circle cx="50" cy="50" r="45" class="circle-progress" data-progress="80"></circle>
+              </svg>
+              <div class="skill-circle-text" style="color: var(--accent-purple);">80%</div>
+            </div>
+            <h5 class="skill-circle-title">Docker</h5>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <div class="skill-circle-item">
+            <div class="skill-circle">
+              <svg>
+                <circle cx="50" cy="50" r="45" class="circle-bg"></circle>
+                <circle cx="50" cy="50" r="45" class="circle-progress" data-progress="90"></circle>
+              </svg>
+              <div class="skill-circle-text" style="color: var(--accent-green);">90%</div>
+            </div>
+            <h5 class="skill-circle-title">Git & GitHub</h5>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Tabs for Category Groups -->
+      <ul class="nav nav-tabs skills-tabs reveal reveal-fade" id="skillsTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link skills-tab-btn active" id="devops-tab" data-bs-toggle="tab" data-bs-target="#devops-panel" type="button" role="tab" aria-controls="devops-panel" aria-selected="true">DevOps</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link skills-tab-btn" id="programming-tab" data-bs-toggle="tab" data-bs-target="#programming-panel" type="button" role="tab" aria-controls="programming-panel" aria-selected="false">Programming</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link skills-tab-btn" id="networking-tab" data-bs-toggle="tab" data-bs-target="#networking-panel" type="button" role="tab" aria-controls="networking-panel" aria-selected="false">Networking</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link skills-tab-btn" id="hardware-tab" data-bs-toggle="tab" data-bs-target="#hardware-panel" type="button" role="tab" aria-controls="hardware-panel" aria-selected="false">Hardware</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link skills-tab-btn" id="softskills-tab" data-bs-toggle="tab" data-bs-target="#softskills-panel" type="button" role="tab" aria-controls="softskills-panel" aria-selected="false">Soft Skills</button>
+        </li>
+      </ul>
+      
+      <!-- Tab Contents -->
+      <div class="tab-content glass-card p-4 p-md-5 reveal reveal-up" id="skillsTabContent">
+        
+        <!-- DevOps Panel -->
+        <div class="tab-pane fade show active" id="devops-panel" role="tabpanel" aria-labelledby="devops-tab">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-linux"></i> Linux</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-git-alt"></i> Git</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-github"></i> GitHub</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-docker"></i> Docker</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-cubes"></i> Kubernetes</span>
+                  <span class="skill-percentage">65%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="65"></div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-jenkins"></i> Jenkins</span>
+                  <span class="skill-percentage">70%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-cloud-arrow-up"></i> Terraform</span>
+                  <span class="skill-percentage">60%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="60"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-aws"></i> AWS Cloud</span>
+                  <span class="skill-percentage">78%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="78"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-scroll"></i> Bash Scripting</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Programming Panel -->
+        <div class="tab-pane fade" id="programming-panel" role="tabpanel" aria-labelledby="programming-tab">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-bootstrap"></i> Bootstrap 5</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="85"></div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-java text-danger"></i> Java Programming</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar purple-color" data-progress="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-react text-cyan"></i> React JS</span>
+                  <span class="skill-percentage">70%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar purple-color" data-progress="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-node-js text-success"></i> Node JS</span>
+                  <span class="skill-percentage">65%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar purple-color" data-progress="65"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Networking Panel -->
+        <div class="tab-pane fade" id="networking-panel" role="tabpanel" aria-labelledby="networking-tab">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-server"></i> DNS (Domain Name System)</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-network-wired"></i> DHCP Configurations</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="75"></div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-ethernet"></i> LAN Networking</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="80"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Hardware Panel -->
+        <div class="tab-pane fade" id="hardware-panel" role="tabpanel" aria-labelledby="hardware-tab">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-microchip"></i> Computer Assembly</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-compact-disc"></i> OS Installation (Linux, Win, macOS)</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-screwdriver-wrench"></i> Hardware Troubleshooting</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="80"></div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-print"></i> Printer Installation & Configs</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-envelope-open-text"></i> Outlook Setup & Diagnostics</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills Panel -->
+        <div class="tab-pane fade" id="softskills-panel" role="tabpanel" aria-labelledby="softskills-tab">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-comments"></i> Communication</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-lightbulb"></i> Problem Solving</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar" data-progress="90"></div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-users"></i> Teamwork</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-clock"></i> Time Management</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-progress-wrap">
+                  <div class="skill-progress-bar success-color" data-progress="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Projects
+       ========================================================================== */ -->
+  <section id="projects" class="projects-section bg-secondary-wrap">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">Projects</h2>
+      <div class="row g-4">
+        
+        <!-- Project 1: Portfolio Website -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card project-card reveal reveal-up">
+            <div class="project-img-wrapper">
+              <svg class="project-img" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#050608"/>
+                <circle cx="200" cy="100" r="50" fill="url(#grad1)" opacity="0.6"/>
+                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#3b82f6" font-family="'Fira Code', monospace" font-size="16" font-weight="bold">Portfolio Website</text>
+                <text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" fill="#a855f7" font-family="'Poppins', sans-serif" font-size="11">Frontend Developer Hub</text>
+                <rect x="25" y="25" width="350" height="150" rx="8" fill="none" stroke="rgba(168, 85, 247, 0.2)" stroke-width="2"/>
+                <defs>
+                  <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3"/>
+                    <stop offset="100%" stop-color="#a855f7" stop-opacity="0.05"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://github.com/sidharth-420" target="_blank" class="project-action-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                  <a href="#" class="project-action-btn" aria-label="Live Demo Link"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-desc">A premium developer landing hub built with a light/dark theme switch, responsive components, and custom illustrations.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Bootstrap</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Fossil -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card project-card reveal reveal-up">
+            <div class="project-img-wrapper">
+              <svg class="project-img" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#050608"/>
+                <circle cx="200" cy="90" r="45" fill="none" stroke="#10b981" stroke-width="2"/>
+                <path d="M180,95 L190,105 L220,80" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+                <text x="50%" y="155%" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="11">Agricultural Vehicle Rentals</text>
+                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#10b981" font-family="'Fira Code', monospace" font-size="18" font-weight="bold">Fossil</text>
+              </svg>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://github.com/sidharth-420" target="_blank" class="project-action-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                  <a href="#" class="project-action-btn" aria-label="Live Demo Link"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Fossil</h3>
+              <p class="project-desc">A premium MERN platform for renting agricultural vehicles and buying natural organic fertilizers, designed to optimize local farming resources.</p>
+              <div class="project-tags">
+                <span class="project-tag">MongoDB</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">Node JS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Kernel Grant -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card project-card reveal reveal-up">
+            <div class="project-img-wrapper">
+              <svg class="project-img" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#050608"/>
+                <path d="M200,50 C180,80 170,110 200,150 C230,110 220,80 200,50 Z" fill="none" stroke="#a855f7" stroke-width="2"/>
+                <line x1="200" y1="50" x2="200" y2="150" stroke="#a855f7" stroke-width="1"/>
+                <text x="50%" y="105%" dominant-baseline="middle" text-anchor="middle" fill="#a855f7" font-family="'Fira Code', monospace" font-size="15" font-weight="bold">Kernel Grant</text>
+                <text x="50%" y="125%" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="10">Natural Seed Platform</text>
+              </svg>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://github.com/sidharth-420" target="_blank" class="project-action-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                  <a href="#" class="project-action-btn" aria-label="Live Demo Link"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Kernel Grant</h3>
+              <p class="project-desc">A platform enabling farmers to purchase high-quality natural seeds, offering payment verification schemes and inventory tracking features.</p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Node</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">MongoDB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Land Scope -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card project-card reveal reveal-up">
+            <div class="project-img-wrapper">
+              <svg class="project-img" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#050608"/>
+                <path d="M150,140 L200,60 L250,140 Z" fill="none" stroke="#3b82f6" stroke-width="2"/>
+                <path d="M120,150 L200,90 L280,150 Z" fill="none" stroke="#3b82f6" stroke-width="1.5" opacity="0.7"/>
+                <text x="50%" y="115%" dominant-baseline="middle" text-anchor="middle" fill="#3b82f6" font-family="'Fira Code', monospace" font-size="15" font-weight="bold">Land Scope</text>
+                <text x="50%" y="132%" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="10">Landscape Trading</text>
+              </svg>
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://github.com/sidharth-420" target="_blank" class="project-action-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                  <a href="#" class="project-action-btn" aria-label="Live Demo Link"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Land Scope</h3>
+              <p class="project-desc">An interactive online landscape buying and selling portal, mapping land parameters, location coordinates, and pricing indices.</p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Node</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">MongoDB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Experience
+       ========================================================================== */ -->
+  <section id="experience" class="timeline-section">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">Professional Experience</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="timeline reveal reveal-up">
+            
+
+            <!-- Experience Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-badge">INTERNSHIP</div>
+              <h3 class="timeline-title">Backend Development Internship</h3>
+              <h4 class="timeline-subtitle"><i class="fa-solid fa-gears me-1"></i>Backend Systems & Real-World Web Apps</h4>
+              <p class="timeline-desc mb-0">
+                Worked on backend development, designing scalable server APIs, optimizing queries, writing database connections, and managing container environments for deployment.
+              </p>
+            </div>
+
+            <!-- Experience Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-badge">INTERNSHIP</div>
+              <h3 class="timeline-title">Java Internship</h3>
+              <h4 class="timeline-subtitle"><i class="fa-brands fa-java me-1"></i>Java Programming & Problem Solving</h4>
+              <p class="timeline-desc mb-0">
+                Focused on object-oriented programming, data structures, algorithms, debugging, and computational logic.
+              </p>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Certifications
+       ========================================================================== */ -->
+  <section id="certifications" class="certifications-section bg-secondary-wrap">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">Certifications</h2>
+      <div class="row g-4">
+        
+        <!-- Cert 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card cert-card reveal reveal-up">
+            <div class="cert-icon code-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3 class="cert-title">Basic Coding Course</h3>
+            <p class="cert-issuer">Programming Institute</p>
+            <span class="cert-date">Verified Competency</span>
+          </div>
+        </div>
+        
+        <!-- Cert 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card cert-card reveal reveal-up">
+            <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3 class="cert-title">Gen AI</h3>
+            <p class="cert-issuer">AI Learning Platform</p>
+            <span class="cert-date">Verified Competency</span>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card cert-card reveal reveal-up">
+            <div class="cert-icon code-icon"><i class="fa-solid fa-code"></i></div>
+            <h3 class="cert-title">HTML Certification</h3>
+            <p class="cert-issuer">W3Schools / Web Academy</p>
+            <span class="cert-date">Verified Competency</span>
+          </div>
+        </div>
+
+        <!-- Cert 4 (AWS/Docker Placeholder) -->
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card cert-card reveal reveal-up">
+            <div class="cert-icon aws-icon"><i class="fa-brands fa-aws"></i></div>
+            <h3 class="cert-title">AWS Certified Cloud Practitioner</h3>
+            <p class="cert-issuer">Amazon Web Services</p>
+            <span class="cert-date text-muted">Placeholder / Under Preparation</span>
+          </div>
+        </div>
+
+        <!-- Cert 5 (Docker Placeholder) -->
+        <div class="col-md-6 col-lg-3 offset-lg-4 offset-md-3 mt-4">
+          <div class="glass-card cert-card reveal reveal-up">
+            <div class="cert-icon docker-icon"><i class="fa-brands fa-docker"></i></div>
+            <h3 class="cert-title">Docker Certified Associate</h3>
+            <p class="cert-issuer">Docker Inc.</p>
+            <span class="cert-date text-muted">Placeholder / Under Preparation</span>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Education Section
+       ========================================================================== */ -->
+  <section id="education" class="timeline-section">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">Education</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="timeline reveal reveal-up">
+            
+            <!-- Ed Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-badge">2022 - 2026</div>
+              <h3 class="timeline-title">B.Tech in Information Technology</h3>
+              <h4 class="timeline-subtitle"><i class="fa-solid fa-building-columns me-1"></i>SNS College of Engineering</h4>
+              <p class="timeline-desc mb-0">
+                Completed undergraduate degree with a **CGPA of 7.0**, studying core engineering disciplines in software systems, database structures, and networks.
+              </p>
+            </div>
+            
+            <!-- Ed Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-badge">2020 - 2022</div>
+              <h3 class="timeline-title">Model Technical Higher Secondary School</h3>
+              <h4 class="timeline-subtitle"><i class="fa-solid fa-school me-1"></i>Kaloor, Kochi</h4>
+              <p class="timeline-desc mb-0">
+                Higher secondary technical education focusing on computer science, electronics, and engineering.
+              </p>
+            </div>
+
+            <!-- Ed Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-badge">2019 - 2020</div>
+              <h3 class="timeline-title">A.C.S Higher Secondary School</h3>
+              <h4 class="timeline-subtitle"><i class="fa-solid fa-school me-1"></i>Kaloor, Kochi</h4>
+              <p class="timeline-desc mb-0">
+                Completed secondary educational studies.
+              </p>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Resume Section
+       ========================================================================== */ -->
+  <section id="resume" class="resume-section bg-secondary-wrap">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">My Resume</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          
+          <div class="resume-preview-container reveal reveal-up">
+            <!-- Mock Resume Layout -->
+            <div class="resume-mockup text-start">
+              <div class="resume-header-mock d-flex justify-content-between align-items-end flex-wrap">
+                <div>
+                  <h3 class="resume-name-mock">SIDHARTH</h3>
+                  <div class="text-cyan font-mono" style="color: var(--accent-cyan);">ASPIRING DEVOPS & CLOUD ENGINEER</div>
+                </div>
+                <div class="text-md-end text-muted font-mono" style="font-size: 0.75rem;">
+                  <span>sidharthshai98@gmail.com</span><br>
+                  <span>github.com/sidharth-420</span>
+                </div>
+              </div>
+              
+              <div class="resume-section-mock">
+                <div class="resume-title-mock">Summary</div>
+                <p class="mb-0 text-muted">Passionate DevOps student and B.Tech Information Technology graduate. Proficient in Linux, Docker, AWS, and Git. Focused on automating deployment pipelines, writing infrastructure configurations, and scaling cloud environments.</p>
+              </div>
+
+              <div class="resume-section-mock">
+                <div class="resume-title-mock">Key Skills</div>
+                <div class="d-flex flex-wrap gap-2 text-muted" style="font-size: 0.75rem;">
+                  <span class="badge bg-dark border border-secondary">Linux</span>
+                  <span class="badge bg-dark border border-secondary">Docker</span>
+                  <span class="badge bg-dark border border-secondary">AWS</span>
+                  <span class="badge bg-dark border border-secondary">Kubernetes</span>
+                  <span class="badge bg-dark border border-secondary">Jenkins</span>
+                  <span class="badge bg-dark border border-secondary">Terraform</span>
+                  <span class="badge bg-dark border border-secondary">Git & GitHub</span>
+                  <span class="badge bg-dark border border-secondary">Java</span>
+                  <span class="badge bg-dark border border-secondary">Networking</span>
+                </div>
+              </div>
+
+              <div class="resume-section-mock">
+                <div class="resume-title-mock">Education</div>
+                <div class="d-flex justify-content-between font-mono" style="font-size: 0.75rem; font-weight: 500; color: var(--text-primary);">
+                  <span>B.TECH IN INFORMATION TECHNOLOGY</span>
+                  <span>CGPA 7.0</span>
+                </div>
+                <p class="text-muted mb-0">SNS College of Engineering (2022 - 2026)</p>
+              </div>
+
+              <div class="resume-overlay"></div>
+            </div>
+            
+          </div>
+          
+          <div class="text-center reveal reveal-up">
+            <!-- Simulated resume download action link pointing to resume.pdf -->
+            <a href="resume.pdf" class="btn glow-btn btn-lg px-5 py-3" download="Sidharth_Resume.pdf">
+              <i class="fa-solid fa-cloud-arrow-down me-2"></i>Download Full Resume (PDF)
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Contact Section
+       ========================================================================== */ -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title reveal reveal-fade">Contact Me</h2>
+      <div class="row g-5">
+        
+        <!-- Contact details -->
+        <div class="col-lg-5">
+          <div class="reveal reveal-left">
+            <h3 class="mb-4">Let's build something together</h3>
+            <p class="text-secondary mb-5">
+              I am currently looking for entry-level DevOps or Cloud Engineering roles, or internships. Feel free to contact me using the form or connect via social media links.
+            </p>
+            
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="contact-info-text">
+                  <h5>Email</h5>
+                  <p><a href="mailto:sidharthshai98@gmail.com">sidharthshai98@gmail.com</a></p>
+                </div>
+              </li>
+              <li class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="contact-info-text">
+                  <h5>Phone</h5>
+                  <p><a href="tel:+919544039575">+91 9544039575</a></p>
+                </div>
+              </li>
+              <li class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-brands fa-github"></i></div>
+                <div class="contact-info-text">
+                  <h5>GitHub</h5>
+                  <p><a href="https://github.com/sidharth-420" target="_blank">github.com/sidharth-420</a></p>
+                </div>
+              </li>
+              <li class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div class="contact-info-text">
+                  <h5>LinkedIn</h5>
+                  <p><a href="https://www.linkedin.com/in/sidharth-shai" target="_blank">linkedin.com/in/sidharth-shai</a></p>
+                </div>
+              </li>
+              <li class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-info-text">
+                  <h5>Location</h5>
+                  <p>Ernakulam, Kerala, India</p>
+                </div>
+              </li>
+            </ul>
+            
+            <!-- Map Container - Centered on Ernakulam, Kerala, India -->
+            <div class="map-container mt-4">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125745.71960251752!2d76.22304910609353!3d9.97235836473634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!2m2!1d76.311681!2d9.981636!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Sidharth Location Map"></iframe>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="col-lg-7">
+          <div class="glass-card p-4 p-md-5 reveal reveal-right">
+            <h3 class="mb-4">Send a Message</h3>
+            
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control form-control-custom" id="formName" placeholder="John Doe" required>
+                    <label for="formName">Your Name</label>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="email" class="form-control form-control-custom" id="formEmail" placeholder="name@example.com" required>
+                    <label for="formEmail">Your Email</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <textarea class="form-control form-control-custom" id="formMessage" placeholder="Type your message here..." required></textarea>
+                    <label for="formMessage">Your Message</label>
+                  </div>
+                </div>
+                <div class="col-12 text-end">
+                  <button type="submit" class="btn glow-btn btn-lg w-100 py-3"><i class="fa-solid fa-paper-plane me-2"></i>Send Message</button>
+                </div>
+              </div>
+              
+              <!-- Form Status Alerts -->
+              <div id="formStatus" class="alert d-none" role="alert"></div>
+            </form>
+            
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Footer
+       ========================================================================== */ -->
+  <footer class="footer-custom text-center text-md-start">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand column -->
+        <div class="col-md-6">
+          <div class="footer-logo">
+            <i class="fa-solid fa-terminal me-2" style="color: var(--accent-purple);"></i><span>Sidharth</span>
+          </div>
+          <p class="text-secondary max-width-350" style="max-width: 350px;">
+            Aspiring DevOps Engineer focused on cloud architecture, automation pipelines, and systems orchestration.
+          </p>
+        </div>
+        
+        <!-- Links column -->
+        <div class="col-md-3 col-6 text-md-start">
+          <h5 class="mb-3 font-mono text-cyan" style="color: var(--accent-cyan); font-size: 0.95rem; font-weight:600;">Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+        
+        <!-- More links -->
+        <div class="col-md-3 col-6 text-md-start">
+          <h5 class="mb-3 font-mono text-cyan" style="color: var(--accent-cyan); font-size: 0.95rem; font-weight:600;">Sections</h5>
+          <ul class="footer-links">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#resume">Resume</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Footer bottom -->
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div>
+          &copy; 2026 Sidharth. All rights reserved. Made with passion.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="https://github.com/sidharth-420" target="_blank" class="text-secondary hover-text-primary" aria-label="GitHub"><i class="fa-brands fa-github fa-lg"></i></a>
+          <a href="https://www.linkedin.com/in/sidharth-shai" target="_blank" class="text-secondary hover-text-primary" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in fa-lg"></i></a>
+          <a href="mailto:sidharthshai98@gmail.com" class="text-secondary hover-text-primary" aria-label="Email"><i class="fa-solid fa-envelope fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-angle-up"></i></button>
+
+  <!-- Bootstrap 5 Bundle JS (with Popper) CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
